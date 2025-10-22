@@ -1,0 +1,15 @@
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+
+export default function HomePage() {
+    return (
+        <div className="flex flex-col items-center justify-center min-h-screen py-2">
+            <Header/>
+            <h1 className="text-4xl font-bold mb-4">Welcome to Board Game Finder</h1>
+            <p className="text-lg text-center max-w-md">
+                Find where to play !
+            </p>
+            <Footer/>
+        </div>
+    );
+}

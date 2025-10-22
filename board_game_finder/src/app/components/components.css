@@ -1,0 +1,9 @@
+navigation {
+    position: absolute;
+    height: 284px;
+    left: 0px;
+    right: 2px;
+    top: 0px;
+    
+    background: linear-gradient(180deg, rgba(39, 28, 20, 0.88) 0%, rgba(110, 63, 29, 0) 100%);
+}
