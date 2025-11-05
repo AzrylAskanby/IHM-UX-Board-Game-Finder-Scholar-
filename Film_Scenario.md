@@ -25,7 +25,7 @@
 
 - cas 2 : <br>
     utilisateur qui cherche un type de location particulier<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── festival
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└──> festival
 
     "
     Je suis sur Rennes ce week-end, et j'aimerais bien trouver un endroit où m'amuser, comme un festival. Heureusement, j'ai l'application Board Game Finder sur mon téléphone portable, qui me permet de le faire facilement. Je n'ai qu'à cliquer sur le type de lieu ou d'événement que je recherche, et la carte apparaît avec seulement les lieux que je veux. Il n'y en a qu'un seul ce week-end, donc le choix est limité. J'espère que ce festival de l'oeil gentil est bien, et que je pourrais rencontrer des gens !
