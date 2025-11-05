@@ -9,6 +9,7 @@ export default function HomePage() {
             <p className="text-lg text-center max-w-md">
                 Find where to play !
             </p>
+            {/* Make components for each research option */}
             <Footer/>
         </div>
     );
