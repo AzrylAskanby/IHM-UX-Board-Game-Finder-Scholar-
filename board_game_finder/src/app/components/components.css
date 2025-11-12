@@ -7,3 +7,9 @@ navigation {
     
     background: linear-gradient(180deg, rgba(39, 28, 20, 0.88) 0%, rgba(110, 63, 29, 0) 100%);
 }
+
+store-info-section {
+    background-color: chocolate;
+}
+
+#map { height: 180px; }
