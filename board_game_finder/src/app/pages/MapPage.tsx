@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 
 export default function HomePage() {
     return (
-        <div className="flex flex-col items-center justify-center min-h-screen py-2">
+        <div className="min-h-screen bg-[#ecded0] text-[#1a1612]">
             <Header/>
             <MapSection/>
             <Footer/>

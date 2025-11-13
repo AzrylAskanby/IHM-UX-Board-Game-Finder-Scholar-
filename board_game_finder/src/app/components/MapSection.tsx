@@ -1,7 +1,6 @@
 import * as React from 'react';
 import Paper from "@mui/material/Paper";
 import MapDropDown from "./MapDropDown";
-import { CenterFocusStrong } from '@mui/icons-material';
 import { Box } from '@mui/material';
 import Map from './MapComponent';
 
@@ -51,7 +50,7 @@ export default function MapSection() {
                 padding: 0,
             }}
         >
-            <h1 className="text-4xl font-bold mb-4">Map Component</h1>
+            <h1 className="text-4xl font-bold mb-6">Map Component</h1>
             <>
                 <MapDropDown
                     Options={Options}
@@ -74,7 +73,7 @@ export default function MapSection() {
                         width: '100%',
                     }}
                 >
-                    <p className="font-semibold">Store: {selected_location.name}</p>
+                    <p className="font-semibold" content='center'>Store: {selected_location.name}</p>
                     <p className="mt-2">Address: {selected_location.address}</p>
                     <p className="mt-2">Opening Hours: {selected_location.hours}</p>
                     <p className="mt-2">Contact: {selected_location.phone}</p>

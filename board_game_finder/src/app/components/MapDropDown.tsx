@@ -40,7 +40,7 @@ export default function MapDropDown({Options, Selections, onSelectionChange} : M
       <List
         component="nav"
         aria-label="Device settings"
-        sx={{ bgcolor: 'background.paper' }}
+        sx={{ bgcolor: '#ecded0' }}
       >
         <ListItemButton
           id="lock-button"
