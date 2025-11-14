@@ -8,6 +8,7 @@ import Checkbox from '@mui/material/Checkbox';
 import ListItemIcon from '@mui/material/ListItemIcon';
 import Box from '@mui/material/Box';
 import SvgIcon, { SvgIconProps } from '@mui/material/SvgIcon';
+import { FileX } from 'lucide-react';
 
 function HomeIcon(props: SvgIconProps) {
   return (
@@ -23,7 +24,7 @@ type MapDropDownProps = {
   onSelectionChange: (index: number) => void;
 };
 
-export default function MapDropDown({Options, Selections, onSelectionChange} : MapDropDownProps) {
+export default function MapDropDown({ Options, Selections, onSelectionChange }: MapDropDownProps) {
 
   const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
   const open = Boolean(anchorEl);
@@ -36,11 +37,14 @@ export default function MapDropDown({Options, Selections, onSelectionChange} : M
   };
 
   return (
-    <div>
+    <div className='filters-for-map'>
       <List
         component="nav"
         aria-label="Device settings"
-        sx={{ bgcolor: '#ecded0' }}
+        sx={{ 
+          bgcolor: '#ecded0',
+          marginRight: 4,
+        }}
       >
         <ListItemButton
           id="lock-button"
@@ -53,6 +57,9 @@ export default function MapDropDown({Options, Selections, onSelectionChange} : M
           <ListItemText
             primary="Location Filter"
             secondary="Choose location types to display on the map"
+            sx={{
+              textAlign: 'center'
+            }}
           />
         </ListItemButton>
       </List>
@@ -71,11 +78,17 @@ export default function MapDropDown({Options, Selections, onSelectionChange} : M
         {Options.map((option, index) => (
           <MenuItem
             key={option}
+            sx={{
+              display: "flex",
+              justifyContent: "flex-end",
+              background: '#fbf6eeff',
+              textAlign: 'center',
+            }}
           >
-            <HomeIcon sx={{ margin : 2 }}/>
-            {option} 
-            <Checkbox 
-              checked={Selections[index]} 
+            <HomeIcon sx={{ margin: 2 }} />
+            {option}
+            <Checkbox
+              checked={Selections[index]}
               onChange={() => onSelectionChange(index)}
             />
           </MenuItem>

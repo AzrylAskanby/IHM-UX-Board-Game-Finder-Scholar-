@@ -27,7 +27,7 @@ export default function MapSection() {
     };
 
     const [selected_location, setSelectedLocation] = React.useState({
-        name : 'Placeholder',
+        name: 'Placeholder',
         address: '99 Placeholder street',
         hours: '10:00 AM - 8:00 PM',
         phone: '02 76 29 83 23'
@@ -35,7 +35,7 @@ export default function MapSection() {
 
     const setLocation = (nameParam: string, addressParam: string, hoursParam: string, phoneParam: string) => {
         setSelectedLocation({
-            name : nameParam,
+            name: nameParam,
             address: addressParam,
             hours: hoursParam,
             phone: phoneParam
@@ -51,17 +51,22 @@ export default function MapSection() {
             }}
         >
             <h1 className="text-4xl font-bold mb-6">Map Component</h1>
-            <>
+            <Box
+                sx={{
+                    width: "100%",
+                    display: "flex",
+                    justifyContent: "flex-end",
+                }}
+            >
                 <MapDropDown
                     Options={Options}
                     Selections={Selections}
                     onSelectionChange={handleChange}
                 />
-            </>
+            </Box>
             <>
-                Map display
-                Markers for board game stores
-                <Map onClickHandle={setLocation}/>
+                Map display + Markers for board game stores
+                <Map onClickHandle={setLocation} />
             </>
             <div>
                 <Paper
@@ -69,8 +74,9 @@ export default function MapSection() {
                     sx={{
                         padding: 2,
                         marginTop: 4,
-                        backgroundColor: '#dc9925ff',
+                        backgroundColor: '#fbf6eeff',
                         width: '100%',
+                        textAlign: 'center',
                     }}
                 >
                     <p className="font-semibold" content='center'>Store: {selected_location.name}</p>
