@@ -23,7 +23,7 @@ export default function AboutPage() {
         <div className="min-h-screen bg-[#ecded0] text-[#1a1612]">
             <Header />
             <main className="px-6 py-12 lg:px-12">
-                <div className="mb-16 grid grid-cols-2 lg:grid-cols-[2fr,1fr] gap-0 lg:gap-4 items-start">
+                <div className="mb-16 grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-0 items-start">
                     <div className="max-w-3xl">
                         <h2 className="mb-4 text-5xl font-bold">À propos</h2>
                         <div className="space-y-4 text-base leading-relaxed">
@@ -50,7 +50,7 @@ export default function AboutPage() {
                 <section className="max-w-md">
                     <h2 className="mb-6 text-2xl font-bold">Pour nous contacter</h2>
                     <form onSubmit={handleSubmit} className="space-y-4">
-                        <div className="grid gap-15 sm:grid-cols-2">
+                        <div className="grid gap-2 lg:gap-15 grid-cols-1 lg:grid-cols-2">
                             <div>
                                 <label htmlFor="firstName" className="mb-2 block text-sm">
                                     Votre prénom
@@ -60,7 +60,7 @@ export default function AboutPage() {
                                     placeholder="Jane"
                                     value={formData.firstName}
                                     onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                                    className="bg-white border-[#8a7a6a]"
+                                    className="bg-white w-full border-[#8a7a6a]"
                                 />
                             </div>
                             <div>
@@ -72,7 +72,7 @@ export default function AboutPage() {
                                     placeholder="Smith"
                                     value={formData.lastName}
                                     onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                                    className="bg-white border-[#8a7a6a]"
+                                    className="bg-white w-full border-[#8a7a6a]"
                                 />
                             </div>
                         </div>
@@ -86,7 +86,7 @@ export default function AboutPage() {
                                 placeholder="email@janefakedomain.net"
                                 value={formData.email}
                                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                className="bg-white border-[#8a7a6a]"
+                                className="bg-white w-full border-[#8a7a6a]"
                             />
                         </div>
                         <div>
@@ -98,7 +98,7 @@ export default function AboutPage() {
                                 placeholder="Entrez votre message ici"
                                 value={formData.message}
                                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                                className="min-h-32 min-l-32 bg-white border-[#8a7a6a]"
+                                className="min-h-32 w-full min-l-32 bg-white border-[#8a7a6a]"
                             />
                         </div>
                         <Button type="submit" className="w-full bg-black text-white hover:bg-[#2a2622]">
