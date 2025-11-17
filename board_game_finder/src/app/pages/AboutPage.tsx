@@ -24,9 +24,8 @@ export default function AboutPage() {
         <div className="min-h-screen bg-[#ecded0] text-[#1a1612]">
             <Header />
             <main className="px-6 py-12 lg:px-12">
-                {/* About Section */}
-                <div className="mb-16 grid gap-8 lg:grid-cols-[1fr,auto] lg:gap-12 items-start">
-                    <div>
+                <div className="mb-16 grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-0 items-start">
+                    <div className="max-w-3xl">
                         <h2 className="mb-4 text-5xl font-bold">À propos</h2>
                         <div className="space-y-4 text-base leading-relaxed">
                             <p>
@@ -40,20 +39,19 @@ export default function AboutPage() {
                             </p>
                         </div>
                     </div>
-                    <div className="flex items-start justify-center lg:justify-end">
+                    <div className="flex items-start justify-center">
+                        {/* Import jenga image at board_game_finder/resources/Jenga.jpg */}
                         <img
-                            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Kh2zKuKTlh65l5LjyTivXWKmmTS4hh.png"
+                            src="/Jenga.jpg"
                             alt="Wooden building blocks stacked vertically"
                             className="rounded-lg shadow-lg w-full max-w-sm lg:max-w-xs object-cover"
                         />
                     </div>
                 </div>
-
-                {/* Contact Form */}
                 <section className="max-w-md">
                     <h2 className="mb-6 text-2xl font-bold">Pour nous contacter</h2>
                     <form onSubmit={handleSubmit} className="space-y-4">
-                        <div className="grid gap-4 sm:grid-cols-2">
+                        <div className="grid gap-2 lg:gap-15 grid-cols-1 lg:grid-cols-2">
                             <div>
                                 <label htmlFor="firstName" className="mb-2 block text-sm">
                                     Votre prénom
@@ -63,7 +61,7 @@ export default function AboutPage() {
                                     placeholder="Jane"
                                     value={formData.firstName}
                                     onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                                    className="bg-white border-[#8a7a6a]"
+                                    className="bg-white w-full border-[#8a7a6a]"
                                 />
                             </div>
                             <div>
@@ -72,10 +70,10 @@ export default function AboutPage() {
                                 </label>
                                 <Input
                                     id="lastName"
-                                    placeholder="Smith@ton"
+                                    placeholder="Smith"
                                     value={formData.lastName}
                                     onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                                    className="bg-white border-[#8a7a6a]"
+                                    className="bg-white w-full border-[#8a7a6a]"
                                 />
                             </div>
                         </div>
@@ -86,10 +84,10 @@ export default function AboutPage() {
                             <Input
                                 id="email"
                                 type="email"
-                                placeholder="email@janesfakdomain.net"
+                                placeholder="email@janefakedomain.net"
                                 value={formData.email}
                                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                className="bg-white border-[#8a7a6a]"
+                                className="bg-white w-full border-[#8a7a6a]"
                             />
                         </div>
                         <div>
@@ -101,7 +99,7 @@ export default function AboutPage() {
                                 placeholder="Entrez votre message ici"
                                 value={formData.message}
                                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                                className="min-h-32 bg-white border-[#8a7a6a]"
+                                className="min-h-32 w-full min-l-32 bg-white border-[#8a7a6a]"
                             />
                         </div>
                         <Button type="submit" className="w-full bg-black text-white hover:bg-[#2a2622]">
