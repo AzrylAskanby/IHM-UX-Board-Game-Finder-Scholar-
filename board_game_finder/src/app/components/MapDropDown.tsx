@@ -42,7 +42,7 @@ export default function MapDropDown({ Options, Selections, onSelectionChange }: 
         component="nav"
         aria-label="Device settings"
         sx={{ 
-          bgcolor: '#ecded0',
+          bgcolor: '#fbf6eeff',
           marginRight: 4,
         }}
       >
