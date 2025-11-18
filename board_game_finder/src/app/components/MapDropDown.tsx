@@ -24,8 +24,9 @@ type MapDropDownProps = {
   onSelectionChange: (index: number) => void;
 };
 
-export default function MapDropDown({ Options, Selections, onSelectionChange }: MapDropDownProps) {
 
+export default function MapDropDown({ Options, Selections, onSelectionChange }: MapDropDownProps) {
+  
   const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
   const open = Boolean(anchorEl);
   const handleClickListItem = (event: React.MouseEvent<HTMLElement>) => {
@@ -89,7 +90,7 @@ export default function MapDropDown({ Options, Selections, onSelectionChange }: 
             {option}
             <Checkbox
               checked={Selections[index]}
-              onChange={() => onSelectionChange(index)}
+              onClick={() => onSelectionChange(index)}
             />
           </MenuItem>
         ))}

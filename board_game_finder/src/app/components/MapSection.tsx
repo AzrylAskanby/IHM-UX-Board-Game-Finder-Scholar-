@@ -4,26 +4,29 @@ import MapDropDown from "./MapDropDown";
 import { Box } from '@mui/material';
 import Map from './MapComponent';
 
-export default function MapSection() {
+type selections = {
+    f: boolean,
+    s: boolean,
+    t: boolean,
+    b: boolean,
+}
+
+export default function MapSection({ f, s, t, b }: selections) {
+
     const Options = [
         'Festivals',
         'Game shops',
-        'District houses',
+        'Tournaments',
         'Game bars',
     ];
 
-    const [Selections, setSelections] = React.useState<boolean[]>([
-        true,
-        true,
-        true,
-        true,
-    ]);
+    const [Selected, setSelected] = React.useState<boolean[]>([f, s, t, b]);
 
     const handleChange = (index: number) => {
-        const newSelections = [...Selections];
-        newSelections[index] = !newSelections[index];
-        setSelections(newSelections);
-        console.log(Selections);
+        const newSelected = [...Selected];
+        newSelected[index] = !newSelected[index];
+        setSelected(newSelected);
+        console.log(Selected);
     };
 
     const [selected_location, setSelectedLocation] = React.useState({
@@ -42,6 +45,8 @@ export default function MapSection() {
         });
     }
 
+    console.log(Selected);
+
     return (
         <Box
             sx={{
@@ -50,24 +55,39 @@ export default function MapSection() {
                 padding: 0,
             }}
         >
-            <h1 className="text-4xl font-bold mb-6">Map Component</h1>
+            <Box
+                sx={{
+                    width: "100%",
+                    display: "flex",
+                    justifyContent: "center",
+                }}
+            >
+                <h1 className="text-4xl font-bold mb-6">Where to play in Rennes ?</h1>
+            </Box>
+            <Box
+                sx={{
+                    width: "100%",
+                    display: "flex",
+                    justifyContent: "center",
+                }}
+            >
+                <p>Click on one of the location markers on the map below for more information</p>
+            </Box>
             <Box
                 sx={{
                     width: "100%",
                     display: "flex",
                     justifyContent: "flex-end",
+                    paddingBottom: 6,
                 }}
             >
                 <MapDropDown
                     Options={Options}
-                    Selections={Selections}
+                    Selections={Selected}
                     onSelectionChange={handleChange}
                 />
             </Box>
-            <>
-                Map display + Markers for board game stores
-                <Map onClickHandle={setLocation} />
-            </>
+            <Map onClickHandle={setLocation} />
             <div>
                 <Paper
                     elevation={2}
