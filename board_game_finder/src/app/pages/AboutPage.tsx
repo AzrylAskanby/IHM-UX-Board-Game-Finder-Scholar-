@@ -1,5 +1,6 @@
 "use client"
 import Header from "../components/Header";
+import Map from "../components/MapSection";
 import Footer from "../components/Footer";
 import { Input, Textarea, Button } from "../components/ui";
 import type React from "react";
