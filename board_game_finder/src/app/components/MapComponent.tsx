@@ -92,21 +92,21 @@ export default function Map({
             address: "20 avenue des Buttes de Coësmes",
             hours: "8h - 23h",
             phone: "non renseigné",
-            position: [51.505, -0.09],
+            position: [48.113328, -1.68333],
         },
         {
             name: "Ailleurs",
             address: "17 rue de pas par là",
             hours: "10h - 17h",
             phone: "02 02 02 02 02",
-            position: [51.505, -0.1],
+            position: [48.113328, -1.69333],
         },
         {
             name: "Une Boutique",
             address: "76 rue du manque d'inspiration",
             hours: "9h - 19h30",
             phone: "06 06 06 06 06",
-            position: [51.505, -0.11],
+            position: [48.113328, -1.70333],
         }
     ]
 
@@ -128,7 +128,7 @@ export default function Map({
             })} */}
 
             <MapContainer
-                center={[51.505, -0.09]}
+                center={[48.113328, -1.68333]}
                 zoom={13}
                 scrollWheelZoom={false}
                 className='map'

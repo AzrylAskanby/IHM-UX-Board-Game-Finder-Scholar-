@@ -99,13 +99,12 @@ export default function MapSection({ f, s, t, b }: selections) {
                         textAlign: 'center',
                     }}
                 >
-                    <p className="font-semibold" content='center'>Store: {selected_location.name}</p>
+                    <p className="font-semibold" content='center'>{selected_location.name}</p>
                     <p className="mt-2">Address: {selected_location.address}</p>
                     <p className="mt-2">Opening Hours: {selected_location.hours}</p>
                     <p className="mt-2">Contact: {selected_location.phone}</p>
                 </Paper>
             </div>
         </Box>
-        //Remember to make it responsive to screen sizes !!
     )
 }
