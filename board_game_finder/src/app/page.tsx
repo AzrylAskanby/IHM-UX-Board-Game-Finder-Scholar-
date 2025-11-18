@@ -1,5 +1,5 @@
 import Image from "next/image";
-import HomePage from "./pages/HomePage";
+import HomePage from "./home/page";
 import MapPage from "./pages/MapPage";
 import AboutPage from "./pages/AboutPage";
 
