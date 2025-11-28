@@ -27,7 +27,7 @@ export default function Header() {
             <div className="flex gap-3">
                 <button onClick={() => router.push("/map")}
                         className="bg-transparent border-[#171717] hover:bg-[#c4b4a0] px-3 py-2 rounded-md text-sm font-medium">
-                    Chercher une adresse
+                    Consulter la carte
                 </button>
                 <button onClick={() => router.push("/")}
                         className="bg-transparent border-[#171717] hover:bg-[#c4b4a0] px-3 py-2 rounded-md text-sm font-medium">

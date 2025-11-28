@@ -44,7 +44,7 @@ export default function HomePage() {
 
                     {/* BOUTON SCROLL VERS SECTION */}
                     <Button
-                        label="Chercher"
+                        label="Commencer ma recherche"
                         onClick={() => {
                             document.getElementById("autour-section")?.scrollIntoView({
                                 behavior: "smooth",
@@ -69,7 +69,7 @@ export default function HomePage() {
                             </h2>
 
                             <p className="text-gray-600 text-[20px] mb-6">
-                                Cherchez où jouer le plus proche de votre position actuelle
+                                Cherchez où jouer au plus proche de votre position actuelle
                             </p>
 
                             {/* 👉 REDIRECTION VERS /map */}
