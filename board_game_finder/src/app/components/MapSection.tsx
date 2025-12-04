@@ -30,9 +30,9 @@ export default function MapSection({ f, s, t, b }: selections) {
     };
 
     const [selected_location, setSelectedLocation] = React.useState({
-        name: 'Placeholder',
-        address: '99 Placeholder street',
-        hours: '10:00 AM - 8:00 PM',
+        name: ' ---Sélectionnez un lieu sur la carte--- ',
+        address: '99 Rue Placeholder',
+        hours: '10h  - 20h ',
         phone: '02 76 29 83 23'
     });
 
@@ -62,7 +62,7 @@ export default function MapSection({ f, s, t, b }: selections) {
                     justifyContent: "center",
                 }}
             >
-                <h1 className="text-4xl font-bold mb-6">Where to play in Rennes ?</h1>
+                <h1 className="text-4xl font-bold mb-6">Où jouer dans Rennes ?</h1>
             </Box>
             <Box
                 sx={{
@@ -71,7 +71,7 @@ export default function MapSection({ f, s, t, b }: selections) {
                     justifyContent: "center",
                 }}
             >
-                <p>Click on one of the location markers on the map below for more information</p>
+                <p>Cliquez sur un des lieux marqués sur la carte ci-dessous pour plus d'informations</p>
             </Box>
             <Box
                 sx={{
@@ -103,9 +103,9 @@ export default function MapSection({ f, s, t, b }: selections) {
                     }}
                 >
                     <p className="font-semibold" content='center'>{selected_location.name}</p>
-                    <p className="mt-2">Address: {selected_location.address}</p>
-                    <p className="mt-2">Opening Hours: {selected_location.hours}</p>
-                    <p className="mt-2">Contact: {selected_location.phone}</p>
+                    <p className="mt-2">Adresse : {selected_location.address}</p>
+                    <p className="mt-2">Horaires d'ouverture : {selected_location.hours}</p>
+                    <p className="mt-2">Contact : {selected_location.phone}</p>
                 </Paper>
             </div>
         </Box>

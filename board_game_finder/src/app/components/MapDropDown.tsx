@@ -24,6 +24,12 @@ type MapDropDownProps = {
   onSelectionChange: (index: number) => void;
 };
 
+const option_trad = {
+    'Festivals': 'Festivals',
+    'Game shops': 'Boutiques de jeux',
+    'Tournaments': 'Tournois',
+    'Game bars': 'Bars à jeux',
+};
 
 export default function MapDropDown({ Options, Selections, onSelectionChange }: MapDropDownProps) {
   
@@ -56,8 +62,8 @@ export default function MapDropDown({ Options, Selections, onSelectionChange }: 
           onClick={handleClickListItem}
         >
           <ListItemText
-            primary="Location Filter"
-            secondary="Choose location types to display on the map"
+            primary="Filtre à lieux"
+            secondary="Sélectionnez quels lieux afficher sur la carte"
             sx={{
               textAlign: 'center'
             }}
@@ -87,7 +93,7 @@ export default function MapDropDown({ Options, Selections, onSelectionChange }: 
             }}
           >
             <HomeIcon sx={{ margin: 2 }} />
-            {option}
+            {option_trad[option as keyof typeof option_trad]}
             <Checkbox
               checked={Selections[index]}
               onClick={() => onSelectionChange(index)}
