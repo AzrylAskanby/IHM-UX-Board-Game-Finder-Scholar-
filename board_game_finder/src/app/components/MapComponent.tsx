@@ -37,8 +37,8 @@ type locationMarkerParams = {
 
 const PositionIcon = L.icon({
     iconUrl: 'board_game_finder/public/noun-location-4775289.png',
-    iconSize:     [60, 60], // size of the icon
-    iconAnchor:   [22, 94], // point of the icon which will correspond to marker's location
+    iconSize: [60, 60], // size of the icon
+    iconAnchor: [22, 94], // point of the icon which will correspond to marker's location
 });
 
 function LocationButton({ name, address, hours, phone, onClickHandle }: loactionPointerParams) {
@@ -75,9 +75,16 @@ function UserLocationButton() {
     )
 }
 
+const reference : String[] = [
+    'Festivals',
+    'Game shops',
+    'Tournaments',
+    'Game bars',
+];
+
 
 export default function Map({
-    onClickHandle,
+    onClickHandle, Selections
 }: {
     onClickHandle: (
         nameParam: string,
@@ -85,6 +92,7 @@ export default function Map({
         hoursParam: string,
         phoneParam: string
     ) => void;
+    Selections: boolean[];
 }) {
     const mockInfo = [
         {
@@ -93,6 +101,7 @@ export default function Map({
             hours: "8h - 23h",
             phone: "non renseigné",
             position: [48.113328, -1.68333],
+            type: "Festivals",
         },
         {
             name: "Ailleurs",
@@ -100,6 +109,7 @@ export default function Map({
             hours: "10h - 17h",
             phone: "02 02 02 02 02",
             position: [48.113328, -1.69333],
+            type: "Game bars",
         },
         {
             name: "Une Boutique",
@@ -107,6 +117,7 @@ export default function Map({
             hours: "9h - 19h30",
             phone: "06 06 06 06 06",
             position: [48.113328, -1.70333],
+            type: "Game shops",
         }
     ]
 
@@ -138,7 +149,10 @@ export default function Map({
                     attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
                     url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                 />
-                {mockInfo.map((info, index) =>
+                <Marker
+                    position={[48.113328, -1.68333]}
+                />
+                {mockInfo.map((info, index) => Selections[reference.indexOf(info.type)] &&
                     <LocationMarker
                         name={info.name}
                         address={info.address}

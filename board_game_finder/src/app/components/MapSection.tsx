@@ -87,7 +87,10 @@ export default function MapSection({ f, s, t, b }: selections) {
                     onSelectionChange={handleChange}
                 />
             </Box>
-            <Map onClickHandle={setLocation} />
+            <Map 
+                onClickHandle={setLocation}
+                Selections={Selected}    
+            />
             <div>
                 <Paper
                     elevation={2}
