@@ -16,3 +16,8 @@ La maquette ainsi fabriquée est consultable à l'addresse suivante :
 ## Auteur·e·s
 
 Chaidron Jules, Nowaczyk Dorian, Vaillant Jade.
+
+________________________________________________________________________________________________
+Objectif élève : rapports avec statistiques sur nos tests
+test de perception : sortir les stats et les analyser
+test utilisateur : sortir 5 scénarios, faire évaluer au moins 10 personnes dessus, avec outils à intégrer
