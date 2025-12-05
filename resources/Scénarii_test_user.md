@@ -29,7 +29,7 @@ Liste des tests utilisateurs pour la phase 2 :
     - Rentre une adresse dans le champ Où voulez vous jouer ?
     - Clique sur le bouton loupe à droite du champs précédent
     - [Autre chose ?] 
-    
+
 ## Test 4 - 
     - L'utilisateur arrive sur la page Home
     - Descend jusqu'à la section Catégorie particulière
@@ -38,5 +38,5 @@ Liste des tests utilisateurs pour la phase 2 :
 
 ## Test 5 - 
     - L'utilisateur arrive sur la page Home
-    - 
+    - Clique sur le bouton Consulter la carte sur le bandeau en haut de page
 
