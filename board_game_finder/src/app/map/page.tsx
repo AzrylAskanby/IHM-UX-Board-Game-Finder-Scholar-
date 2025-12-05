@@ -9,7 +9,7 @@ import { useEffect } from "react";
 export default function MapPage() {
 
     const params = useSearchParams();
-    let selection : boolean[] = [true, true, true, true]; //fstb
+    let selection : boolean[] = [true, true, true, true];
 
     if (params.get('adresse')) {
         console.log("hehe, j'm'en cogne");
@@ -33,7 +33,7 @@ export default function MapPage() {
 
     return (
         <div className="min-h-screen bg-[#ecded0] text-[#1a1612]">
-            <Header />
+            <Header/>
             <MapSection
                 f={selection[0]}
                 s={selection[1]}

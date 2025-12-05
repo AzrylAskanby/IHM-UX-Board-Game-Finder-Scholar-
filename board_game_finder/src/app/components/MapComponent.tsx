@@ -4,8 +4,6 @@ import IconButton from '@mui/material/IconButton';
 import { info } from 'console';
 import L, { LatLngExpression, LatLngTuple } from 'leaflet';
 import ReactDOMServer from 'react-dom/server';
-// import { useEffect } from "react";
-
 import { MapContainer, TileLayer, useMap, Marker, Popup } from 'react-leaflet';
 
 type loactionPointerParams = {
@@ -37,8 +35,8 @@ type locationMarkerParams = {
 
 const PositionIcon = L.icon({
     iconUrl: 'board_game_finder/public/noun-location-4775289.png',
-    iconSize: [60, 60], // size of the icon
-    iconAnchor: [22, 94], // point of the icon which will correspond to marker's location
+    iconSize: [60, 60],
+    iconAnchor: [22, 94],
 });
 
 function LocationButton({ name, address, hours, phone, onClickHandle }: loactionPointerParams) {
@@ -57,7 +55,6 @@ function LocationMarker({ name, address, hours, phone, position, onClickHandle }
     return (
         <Marker
             position={position as (LatLngTuple)}
-            icon={PositionIcon}
             eventHandlers={{
                 click: () => {
                     onClickHandle(name, address, hours, phone);
@@ -126,17 +123,6 @@ export default function Map({
             <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
                 integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
                 crossOrigin="" />
-            {/* <UserLocationButton />
-            {mockInfo.map((info, index) => {
-                return (<LocationButton
-                    key={index}
-                    name={info.name}
-                    address={info.address}
-                    hours={info.hours}
-                    phone={info.phone}
-                    onClickHandle={onClickHandle}
-                />)
-            })} */}
 
             <MapContainer
                 center={[48.113328, -1.68333]}
